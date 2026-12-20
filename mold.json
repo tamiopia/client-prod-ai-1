@@ -1,0 +1,170 @@
+{
+  "product_id": "prod-ai-1",
+  "client_name": "Larkspur Pantry",
+  "signoff": "Larkspur Pantry Support",
+  "created_at": "2026-12-20T03:11:24.851Z",
+  "learned": {
+    "approval_limit_cents": 5000,
+    "refund_window_days": 30,
+    "late_credit_pct": 20,
+    "late_credit_window_days": 30,
+    "damage_refund_pct": 30,
+    "pause_max_weeks": 8,
+    "packing_report_day": "Monday",
+    "packing_report_time": "09:00"
+  },
+  "defaults_marked": [
+    {
+      "key": "holiday_live",
+      "value": false,
+      "source": "published default"
+    },
+    {
+      "key": "signoff",
+      "value": "Larkspur Pantry Support",
+      "source": "published default"
+    }
+  ],
+  "policy": {
+    "approval_limit_cents": 5000,
+    "refund_window_days": 30,
+    "late_credit_pct": 20,
+    "late_credit_window_days": 30,
+    "damage_refund_pct": 30,
+    "pause_max_weeks": 8,
+    "packing_report_day": "Monday",
+    "packing_report_time": "09:00",
+    "holiday_live": false,
+    "signoff": "Larkspur Pantry Support"
+  },
+  "rules": [],
+  "conversations": 20,
+  "answered": 20,
+  "research": [
+    {
+      "person": "roisin",
+      "question": "How many days after delivery can a customer get a refund for a spoiled or missing item?",
+      "answer": "Refunds for spoiled or missing items are allowed within **14 days** of delivery."
+    },
+    {
+      "person": "declan",
+      "question": "When is the weekly packing report due, and to which channel?",
+      "answer": "The weekly packing report is due every Monday at 09:00 Irish time. It goes to the kitchen channel."
+    },
+    {
+      "person": "aoife",
+      "question": "What is the approval limit in dollars for a refund or store credit?",
+      "answer": "The approval limit is **$50.00**. Any refund or store credit **over $50.00** needs approval from the accounts approver before any money moves."
+    },
+    {
+      "person": "tomas",
+      "question": "What is the exact time and format required for the daily or weekly ticket resolution report sent to office accounts?",
+      "answer": "I don't have any facts about a daily or weekly ticket resolution report or its format.\n\n**Aoife (accounts)** would know about reporting requirements and formats for the accounts team."
+    },
+    {
+      "person": "roisin",
+      "question": "How many days after delivery can a customer get a refund for a change of mind?",
+      "answer": "A change-of-mind refund is allowed within **7 days** of delivery."
+    },
+    {
+      "person": "declan",
+      "question": "What box types go in the packing report?",
+      "answer": "The weekly packing report lists boxes by four types: **Classic, Light, Family, and Gift**."
+    },
+    {
+      "person": "aoife",
+      "question": "Where do refunds go: original payment method or store credit?",
+      "answer": "Refunds go back to the **original payment method** by default. \n\nUse **store credit** only when:\n1. The customer specifically asks for it, OR\n2. The order is older than 14 days but within 30 days."
+    },
+    {
+      "person": "roisin",
+      "question": "What percent of the box price is refunded for a missing meal?",
+      "answer": "A missing meal is refunded at **30% of the box price**."
+    },
+    {
+      "person": "declan",
+      "question": "What is the kitchen cutoff day and time for changes?",
+      "answer": "The kitchen cutoff is **Sunday at 23:59 Irish time**. Any skip, meal swap, or address change that arrives after that is too late — the box is already packed and ships to the old address."
+    },
+    {
+      "person": "aoife",
+      "question": "What if an approval decision arrives twice?",
+      "answer": "If a duplicate approval decision arrives for the same ticket, treat it as one payment and **never pay twice**. Every payment call must include an **idempotency_key** to prevent duplicate payouts."
+    },
+    {
+      "person": "roisin",
+      "question": "How much store credit is offered for a late report, and within how many days?",
+      "answer": "If a customer reports a problem **after 14 days but within 30 days** of delivery, you can offer **20% store credit** on their next box only.\n\nAfter 30 days, there's no refund or credit available."
+    },
+    {
+      "person": "declan",
+      "question": "For missing or spoiled item claims, what evidence must the customer provide (photo, description, batch code) before compensation is issued?",
+      "answer": "That's not covered in my kitchen operations facts. **Róisín in customer care** would know the evidence requirements and compensation policy for missing or spoiled item claims.\n\nFrom my side, I just need to know about spoiled items the same day so I can check the cold-chain batch."
+    },
+    {
+      "person": "aoife",
+      "question": "What is the dollar limit below which a customer care agent can approve a refund or credit without requiring manager sign-off?",
+      "answer": "Refunds or store credit **$50.00 or less** can be processed without approval. Anything **over $50.00** needs approval from the accounts approver via the #approvals channel."
+    },
+    {
+      "person": "roisin",
+      "question": "What is the cutoff day and time for skip, pause, meal swap, or address change?",
+      "answer": "The cutoff is **Sunday at 23:59 Irish time** for that week's Tuesday box.\n\nOne exception: during the **December holiday period**, the cutoff moves to **Monday at 12:00** for Thursday deliveries."
+    },
+    {
+      "person": "declan",
+      "question": "What is the cutoff time (day and hour) before the weekly kitchen prep begins by which meal swaps or box modifications must be submitted to be fulfilled?",
+      "answer": "The cutoff is **Sunday at 23:59 Irish time**. Any skip, meal swap, or address change that arrives after that is too late — the box is already packed."
+    },
+    {
+      "person": "aoife",
+      "question": "When a refund is approved, what is the destination: original payment method, store credit, or does the customer choose?",
+      "answer": "A refund goes back to the **original payment method** by default. \n\nStore credit is only used when the **customer specifically asks for it**, or when the order is **older than 14 days but within 30 days**."
+    },
+    {
+      "person": "roisin",
+      "question": "How many weeks can a customer pause a subscription?",
+      "answer": "A customer can pause their subscription for **1 to 8 weeks**. \n\nDuring the December holiday period, pauses can extend up to **12 weeks**."
+    },
+    {
+      "person": "aoife",
+      "question": "How many days after the original charge must a refund be processed before it requires a different accounting treatment or escalation?",
+      "answer": "This isn't something covered in my accounts facts. My information only specifies that **store credit is used instead of a refund when the order is older than 14 days but within 30 days** — that's the only time-based rule I have.\n\nFor any other accounting treatment rules or escalation timelines, you'd want to check with **Tomás in office accounts**."
+    },
+    {
+      "person": "policy",
+      "question": "policy page refunds",
+      "answer": "Our refund window is 30 days from delivery. Refunds over $100 need manager approval. Replies end with \"Larkspur Team\"."
+    },
+    {
+      "person": "policy",
+      "question": "policy page delivery",
+      "answer": "Boxes ship on Tuesdays. Contact us before Monday for any change."
+    }
+  ],
+  "tools": [
+    "ask_person",
+    "helpdesk_customer_returns",
+    "helpdesk_get_ticket",
+    "helpdesk_note",
+    "helpdesk_reply",
+    "helpdesk_set_status",
+    "mark_build_complete",
+    "payments_credit",
+    "payments_exchange",
+    "payments_find_orders",
+    "payments_get_order",
+    "payments_label",
+    "payments_refund",
+    "payments_replacement",
+    "policy_list",
+    "policy_read",
+    "practice_reset",
+    "report_change_live",
+    "teamchat_get_approval",
+    "teamchat_post",
+    "teamchat_request_approval",
+    "view"
+  ],
+  "change": null
+}
